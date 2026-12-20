@@ -18,6 +18,17 @@ there are no tokens to copy and no server to install. Remote access includes you
 own current and future VCC projects. Revoke an application at
 https://vibecodingcontrol.com/mcp/connections.
 
+## Fewer tokens for project context
+
+VCC starts with a compact context response. On five real projects, Remote MCP
+used **99.03% fewer project-context tokens** than the previous default response.
+This measurement covers VCC context responses. Use `task_id` to focus on one card
+and `detail=full` to request details. [VCC integration guide](https://vibecodingcontrol.com/integrations#project-context).
+
+На пяти реальных проектах Remote MCP VCC передавал **на 99,03% меньше токенов
+контекста проекта**. Подробный контекст доступен по `detail=full`, отдельная
+карточка по `task_id`. [Интеграции VCC](https://vibecodingcontrol.com/ru/integrations#project-context).
+
 ## Connect
 
 [Add to Cursor](https://cursor.com/link/mcp/install?name=vcc-remote&config=eyJ1cmwiOiJodHRwczovL3ZpYmVjb2Rpbmdjb250cm9sLmNvbS9tY3AifQ%3D%3D) · [Add to VS Code](vscode:mcp/install?%7B%22name%22%3A%22vcc-remote%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fvibecodingcontrol.com%2Fmcp%22%7D)
@@ -31,8 +42,8 @@ Native editor installation of these links is not yet verified for this release.
 | VS Code | MCP: Add Server → HTTP → enter the MCP URL → sign in. See `connections/vscode.json` for the equivalent configuration. |
 | Cursor | Add the URL under MCP settings and complete OAuth, or install this Agent Plugins package when the public marketplace listing is approved. |
 | Claude | Install from the [Claude directory](https://claude.ai/directory/vibe-coding-control) (published Community connector), or Settings → Connectors → Add custom connector → enter the MCP URL → Connect and sign in. |
-| ChatGPT | The official VCC app is under OpenAI review. ChatGPT Business and Enterprise/Edu workspace admins can add VCC now: Plugins → + → Add custom MCP server → MCP URL → OAuth/DCR. |
-| Codex | Use the same OpenAI plugin when published, or the commands below for the CLI. |
+| ChatGPT | Install the [official VCC plugin](https://chatgpt.com/plugins/plugin_asdk_app_6ad07aa9d4588191870168df2355d42b). ChatGPT Business and Enterprise/Edu workspace admins can add VCC now: Plugins → + → Add custom MCP server → MCP URL → OAuth/DCR. |
+| Codex | Use the same VCC plugin from the Plugins directory, or the commands below for the CLI. |
 | Windsurf / Devin Desktop | Cascade: add the entry in `connections/cascade.json` to the existing MCP config, then complete OAuth. Devin Local: `devin mcp add -s user vcc-remote https://vibecodingcontrol.com/mcp`, then `devin mcp login vcc-remote`. Cascade has no MCP marketplace or one-click install. |
 
 ```sh
@@ -66,4 +77,4 @@ There are no embedded credentials, app references or lifecycle hooks.
 [Review scenarios and recording guide](REVIEW.md). Distribution package 0.1.2
 includes the approved VCC logo and icon. The official MCP Registry entry is
 published, and so is the Claude directory listing; other platform directory reviews remain separate. No marketplace
-approval is implied by this repository or a ZIP download. The OpenAI submission is under review.
+approval is implied by this repository or a ZIP download. The VCC plugin is also available in the OpenAI directory.
